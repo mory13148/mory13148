@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Mory Adama Dembélé: AI & ML Student, Computer Vision" width="100%"/>
+<img src="banner.svg" alt="Mory Adama Dembélé: AI & ML Student, Computer Vision" width="100%"/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-mory--adama.vercel.app-a3e635?style=for-the-badge&logo=vercel&logoColor=black)](https://mory-adama.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mory13148-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mory13148/)
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-mory13148-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/mory13148)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:moryadamadembele40@gmail.com)
 
-<img src="assets/signal.svg" alt="Profile signal: AOAI 2026 Bronze, IOAI 2025 Level 2 Award, 1st in the Mali national AI selection, PlantDX 96.67%" width="100%"/>
+<img src="signal.svg" alt="Profile signal: AOAI 2026 Bronze, IOAI 2025 Level 2 Award, 1st in the Mali national AI selection, PlantDX 96.67%" width="100%"/>
 
-<img src="assets/projects.svg" alt="Featured projects" width="100%"/>
+<img src="projects.svg" alt="Featured projects" width="100%"/>
 
 [**PlantDX**](https://github.com/mory13148/PlantDX) ([live demo](https://plantdx.streamlit.app/)) ·
 [**AstroHealt**](https://github.com/mory13148/AstroHealt) ·
